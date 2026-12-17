@@ -4,10 +4,6 @@
         "url": "https://github.com/cbedwards-dfw/xldiff"
     },
     {
-        "package": "testmaker",
-        "url": "https://github.com/cbedwards-dfw/testmaker"
-    },
-    {
         "package": "TAMMsupport",
         "url": "https://github.com/cbedwards-dfw/TAMMsupport"
     },
@@ -31,10 +27,6 @@
 	  {
         "package": "framrosetta",
         "url": "https://github.com/FRAMverse/framrosetta"
-    },
-    {
-        "package": "namespacify",
-        "url": "https://github.com/cbedwards-dfw/namespacify"
     },
     {
         "package": "rrViewer",
