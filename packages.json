@@ -51,5 +51,7 @@
     {
       "package": "codeInspectr",
       "url": "https://github.com/cbedwards-dfw/codeInspectr"
-    }
+    },
+    { "package": "framverse",
+    "url": "https://github.com/FRAMverse/framverse" }
 ]
